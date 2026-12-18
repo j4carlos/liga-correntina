@@ -37,6 +37,10 @@ def goles_por_fecha(base):
     return consultar(base, "goles_por_fecha")
 
 
+def posiciones(base):
+    return consultar(base, "posiciones")
+
+
 if __name__ == "__main__":
     for fecha, goles in goles_por_fecha(cargar()):
         print(f"Fecha {fecha}: {goles} goles")
